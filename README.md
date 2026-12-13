@@ -1,5 +1,13 @@
 # 象五子棋
 
+## Creator 1.1.0 渠道入口
+
+在 small-games 父仓库初始化本子模块后，从根目录 `game-build.local.mjs` 选择 `SMALL_GAMES_BUILD_PROFILE=xiangqi-five` 构建微信小游戏、TapTap H5 或 TapTap 原生包。`creator/Game.ts` 与 `creator/Board.ts` 接入父仓库 `platforms/creator-club`，独立复用本库棋规、电脑、八题棋谱与本地对弈存档。两套棋盘支持同机和人机，联机使用九路棋盘和服务端抽子。战术题按局解锁提示，组合题包含第二步提醒。人机第一次悔棋免费，已抽到的棋子仍须上场。
+
+见[交互设计](docs/design/creator/README.md)、[操作图集](docs/design/creator/atlas.html)和[上架资料](publishing/STATUS.md)。独立克隆本库仍可运行下述 Web 版本。渠道工程需要父仓库的 Creator 场景与构建器。
+
+## 独立 Web 版本
+
 象棋的走法，五子棋的胜负。移动端优先，支持单人挑战、双人同屏、两种棋盘和八题战术练习，无第三方运行依赖。当前 H5 使用山亭纸面主题；父仓库的 Canvas 入口复用规则、电脑与存档模块。
 
 ## 运行与验证
